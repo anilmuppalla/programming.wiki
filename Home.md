@@ -1,1 +1,1 @@
-Welcome to the programming wiki!
+[[Computer Science Trivia]]
